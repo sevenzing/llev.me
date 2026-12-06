@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "encode-reward": "tsx scripts/encode-reward.ts"
+    "encode-reward": "tsx scripts/encode-reward.ts",
+    "cv": "tectonic --outdir public cv/cv.tex"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.3.0",
