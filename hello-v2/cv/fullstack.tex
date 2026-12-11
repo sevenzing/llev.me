@@ -1,0 +1,136 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+\moderncvstyle{banking}
+\moderncvcolor{black}
+
+\usepackage[scale=0.91]{geometry}
+
+\name{Lev}{Lymarenko}
+\title{Senior Full Stack Engineer}
+\address{Belgrade, Serbia (UTC+1), remote}{}{}
+\email{cv@llev.me}
+\social[github]{sevenzing}
+\social[telegram]{llevchiks}
+\homepage{llev.me}
+
+\begin{document}
+% Neutral PDF title: the served file must not reveal which variant it is.
+\hypersetup{pdftitle={Lev Lymarenko -- CV}}
+\makecvtitle
+
+\section{Summary}
+Senior full stack engineer with 5+ years of shipping production products: Rust, Python and TypeScript backends with React frontends. Built an agentic AI platform for pharma, crypto payment backends and developer-facing APIs; led the Rust team at Blockscout, the open-source block explorer used by hundreds of EVM networks.
+
+\textbf{High agency.} I own features end to end, from design to production and support, and work well without a detailed spec.
+
+\textbf{AI-native.} I use AI agents in daily development (Claude Code is my main harness) and have built LLM-agent products in production.
+
+\section{Skills}
+\cvitem{Languages}{\textbf{Python}, \textbf{TypeScript}, \textbf{Rust} (all expert, production); Go, Solidity}
+\cvitem{Frontend}{React, Next.js, Astro, Vite; Tailwind CSS, Radix UI, shadcn/ui, Chakra UI; Zustand, React Hook Form, Framer Motion}
+\cvitem{Backend}{REST, GraphQL, gRPC, OpenAPI; Hono, microservices, event-driven architecture (Kafka, RabbitMQ), async services}
+\cvitem{Data}{PostgreSQL (schema design, high-volume ingestion), Redis, Prisma, Drizzle ORM, sqlx}
+\cvitem{Testing \& Infra}{Playwright, Jest, Testing Library; Docker, Kubernetes, AWS, Nginx, GitHub Actions CI/CD}
+\cvitem{AI \& Agents}{LLM agent orchestration, tool calling, agent evaluation; Claude Code, MCP, agentic coding workflows}
+\cvitem{Domains}{Fintech \& crypto payments, AI products, Ethereum/EVM, blockchain indexing}
+
+\section{Experience}
+
+\cventry
+  {Mar 2026 -- Oct 2026}
+  {Full Stack Engineer}
+  {NameHash Labs}
+  {}
+  {}
+  {
+    \begin{itemize}
+      \item Built indexing infrastructure and a public API for the Ethereum Name Service (ENS), covering both ENS v1 and the new v2 protocol.
+      \item Shipped features end to end: backend endpoint and data model first, then the React UI that uses it.
+      \item Stack: TypeScript, Hono, PostgreSQL, Drizzle ORM; React, Astro, Radix UI, Tailwind CSS.
+    \end{itemize}
+  }
+
+\cventry
+  {Dec 2025 -- Mar 2026}
+  {Full Stack Engineer (part-time)}
+  {BIOPTIC (Optic, Inc.)}
+  {}
+  {}
+  {
+    \begin{itemize}
+      \item Full stack development of BIOPTIC's agentic AI platform for pharma: LLM agents that run in parallel to scout drug assets, track competitors and support due diligence across clinical-trial registries, patents and publications.
+      \item Python backend for agent orchestration, data ingestion and report generation; React frontend with Radix UI and Tailwind CSS.
+    \end{itemize}
+  }
+
+\cventry
+  {May 2022 -- Mar 2026}
+  {Rust Team Lead / Software Engineer}
+  {Blockscout}
+  {}
+  {}
+  {
+    \begin{itemize}
+      \item Led a team of 5 Rust engineers (in a 30-person company) building the microservices behind Blockscout, the open-source block explorer (5k+ GitHub stars) running on hundreds of EVM networks. Owned scalability, reliability and performance.
+      \item Took frontend tasks in the React / Next.js explorer UI (Chakra UI, Playwright tests) to ship features that touched both the API and the interface.
+      \item Owned end-to-end delivery of platform features: smart-contract verification, metadata services, admin tooling and infrastructure automation.
+      \item Helped build Blockscout-as-a-Service and expand multi-chain support, turning a self-hosted product into a managed offering.
+      \item Mentored engineers, ran code reviews and improved team processes and observability.
+    \end{itemize}
+  }
+
+\cventry
+  {Oct 2021 -- Apr 2022}
+  {Backend Developer}
+  {FIX}
+  {}
+  {}
+  {
+    \begin{itemize}
+      \item Built backend for crypto buy/sell services and internal tools: APIs, data schemas, messaging workflows and third-party integrations.
+    \end{itemize}
+  }
+
+\cventry
+  {Jun 2021 -- Sep 2021}
+  {Software Developer}
+  {Yandex}
+  {}
+  {}
+  {
+    \begin{itemize}
+      \item Built deployment automation and incident-management tooling, including React interfaces for internal services.
+    \end{itemize}
+  }
+
+\cventry
+  {Mar 2021 -- Jun 2021}
+  {DevOps / Backend Developer}
+  {Stride}
+  {}
+  {}
+  {
+    \begin{itemize}
+      \item Designed and built a crypto purchase platform from scratch: architecture, backend services, CI/CD and developer tooling.
+    \end{itemize}
+  }
+
+
+\section{Open Source}
+\cvitem{alloy-ccip-read}{Rust implementation of the CCIP-read (EIP-3668) protocol for the alloy ecosystem. \url{https://github.com/sevenzing/alloy-ccip-read}}
+\cvitem{ens-normalize-rs}{Rust implementation of ENS name normalization (ENSIP-15). \url{https://github.com/sevenzing/ens-normalize-rs}}
+\cvitem{actix-prost}{Generates actix-web HTTP APIs from protobuf/gRPC definitions; used across Blockscout's Rust services. \url{https://github.com/blockscout/actix-prost}}
+\cvitem{Hackathon}{2nd place, TON blockchain hackathon. \url{https://github.com/sevenzing/hack-a-ton}}
+\cvitem{llev.me}{Personal site and playground of React / Next.js apps, all in one repo. \url{https://github.com/sevenzing/llev.me}}
+
+\section{Education}
+
+\cventry
+  {2019 -- 2023}
+  {B.Sc. in Computer Science}
+  {Innopolis University}
+  {}
+  {}
+  {Focus on distributed systems, operating systems, networking and software engineering.}
+
+\end{document}
