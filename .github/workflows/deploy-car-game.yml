@@ -1,0 +1,33 @@
+name: Deploy car-game
+on:
+  push:
+    branches: [main]
+    paths: ["car-game/**", ".github/workflows/deploy-car-game.yml"]
+  workflow_dispatch:
+
+concurrency: deploy-car-game
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: car-game
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: yarn
+          cache-dependency-path: car-game/yarn.lock
+      - run: yarn install --frozen-lockfile
+      - run: yarn build
+      - name: Upload to tachka
+        env:
+          SSH_KEY: ${{ secrets.TACHKA_DEPLOY_KEY }}
+          KNOWN_HOSTS: ${{ secrets.TACHKA_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh
+          echo "$SSH_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          echo "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          rsync -rltz --delete --delay-updates -e "ssh -i ~/.ssh/deploy" dist/ deploy@tachka.llev.me:car/
